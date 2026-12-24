@@ -53,7 +53,7 @@
 
 **ต้องใช้:** Windows 10 หรือ 11 (64 บิต) · อินเทอร์เน็ตเฉพาะตอนใช้ห้องออนไลน์และแสดงรายการบนเว็บ
 
-1. เปิดหน้า [**Releases**](https://github.com/JamornzMedia/TournamentManager/releases/latest) แล้วกดไฟล์ `TournamentManager_v0.1.15_Windows_x64_Setup.exe` เพื่อดาวน์โหลด
+1. เปิดหน้า [**Releases**](https://github.com/JamornzMedia/TournamentManager/releases/latest) แล้วกดไฟล์ `TournamentManager_v0.1.16_Windows_x64_Setup.exe` เพื่อดาวน์โหลด
 2. ดับเบิลคลิกไฟล์ แล้วกดติดตั้งตามขั้นตอน (ไม่ต้องใช้สิทธิ์ผู้ดูแลเครื่อง)
 3. เปิด **TournamentManager** จากไอคอนบน Desktop หรือ Start Menu หน้าโปรแกรมจะเปิดขึ้นมาเอง
 
@@ -284,6 +284,13 @@
 
 ## ประวัติเวอร์ชัน
 
+### v0.1.16
+
+- ถ้าข้อมูลในเครื่องกับบนเว็บไม่ตรงกัน โปรแกรมถามก่อนเสมอว่าจะดึงจากเว็บลงมา หรือส่งเครื่องนี้ขึ้นไป พร้อมบอกว่าจะมีทีม คู่แข่ง หรือผลอะไรหายบ้าง
+- แข่ง 2 สนาม แต่ละเครื่องคุมคนละสนาม เลือกได้ว่าผลของสนามไหนใช้จากเครื่องไหน แล้วรวมเป็นชุดเดียว
+- ส่งทับไปแล้วเปลี่ยนใจ กดกู้ชุดที่เคยอยู่บนเว็บกลับมาได้
+- แก้ไข: เครื่องที่มีรายการเดียวกันแต่ยังไม่มีข้อมูล อาจส่งชุดเปล่าทับตารางบนเว็บเองตอนเปิดโปรแกรม
+
 ### v0.1.15
 
 - อัปเดตจากในโปรแกรมได้เลย: มีเวอร์ชันใหม่จะเด้งบอกว่าตอนนี้ใช้รุ่นอะไร รุ่นล่าสุดคืออะไร และมีอะไรใหม่
@@ -400,7 +407,7 @@ TournamentManager ใช้งาน**ฟรี** · © JamornzMedia
 
 You need Windows 10 or 11 (64-bit).
 
-1. Open [Releases](https://github.com/JamornzMedia/TournamentManager/releases/latest) and download `TournamentManager_v0.1.15_Windows_x64_Setup.exe`.
+1. Open [Releases](https://github.com/JamornzMedia/TournamentManager/releases/latest) and download `TournamentManager_v0.1.16_Windows_x64_Setup.exe`.
 2. Run it. Administrator rights are not needed. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**.
 3. Open TournamentManager from the desktop icon.
 
