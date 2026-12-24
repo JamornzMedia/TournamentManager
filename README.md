@@ -53,14 +53,14 @@
 
 **ต้องใช้:** Windows 10 หรือ 11 (64 บิต) · อินเทอร์เน็ตเฉพาะตอนใช้ห้องออนไลน์และแสดงรายการบนเว็บ
 
-1. เปิดหน้า [**Releases**](https://github.com/JamornzMedia/TournamentManager/releases/latest) แล้วกดไฟล์ `TournamentManager_v0.1.14_Windows_x64_Setup.exe` เพื่อดาวน์โหลด
+1. เปิดหน้า [**Releases**](https://github.com/JamornzMedia/TournamentManager/releases/latest) แล้วกดไฟล์ `TournamentManager_v0.1.15_Windows_x64_Setup.exe` เพื่อดาวน์โหลด
 2. ดับเบิลคลิกไฟล์ แล้วกดติดตั้งตามขั้นตอน (ไม่ต้องใช้สิทธิ์ผู้ดูแลเครื่อง)
 3. เปิด **TournamentManager** จากไอคอนบน Desktop หรือ Start Menu หน้าโปรแกรมจะเปิดขึ้นมาเอง
 
 > [!NOTE]
 > ถ้า Windows ขึ้นหน้าจอ "Windows protected your PC" ให้กด **More info** แล้ว **Run anyway** เพราะตัวติดตั้งยังไม่มีลายเซ็นดิจิทัล
 
-**อัปเดตเวอร์ชันใหม่:** โปรแกรมเช็คให้เองตอนเปิด (หรือกด **ตรวจสอบอัปเดต** ที่เมนูซ้ายล่าง) ดาวน์โหลดตัวติดตั้งตัวใหม่แล้วติดตั้งทับได้เลย รายการแข่ง ทีม ตาราง และโลโก้เดิมยังอยู่ครบ ตัวติดตั้งจะปิดโปรแกรมเดิมให้ก่อนติดตั้ง
+**อัปเดตเวอร์ชันใหม่:** โปรแกรมเช็คให้เองตอนเปิด (หรือกด **ตรวจสอบอัปเดต** ในเมนูซ้าย) ตั้งแต่ v0.1.15 กด **ดาวน์โหลด** แล้วกด **ติดตั้งและเปิดใหม่** ในหน้าต่างนั้นได้เลย รุ่นเก่ากว่านี้ให้ดาวน์โหลดมาติดตั้งทับ ข้อมูลเดิมยังอยู่ครบ
 
 ---
 
@@ -284,6 +284,13 @@
 
 ## ประวัติเวอร์ชัน
 
+### v0.1.15
+
+- อัปเดตจากในโปรแกรมได้เลย: มีเวอร์ชันใหม่จะเด้งบอกว่าตอนนี้ใช้รุ่นอะไร รุ่นล่าสุดคืออะไร และมีอะไรใหม่
+- กดดาวน์โหลดแล้วกดติดตั้งได้ในหน้าเดียว โปรแกรมปิด ติดตั้ง แล้วเปิดกลับมาเอง ข้อมูลเดิมอยู่ครบ
+- ตรวจไฟล์ติดตั้งก่อนทุกครั้ง ไฟล์ไม่ครบหรือไม่ตรงกับที่ปล่อยไว้จะไม่ติดตั้งให้
+- ไม่ติดตั้งเองโดยไม่ถาม และเตือนก่อนถ้ามีคู่กำลังแข่งสดหรืออยู่ในห้องออนไลน์
+
 ### v0.1.14
 
 - รายการเดียว ใช้ได้ทุกเครื่อง: สร้างที่บ้าน เปิดโน้ตบุ๊กที่ใช้อีเมลเดียวกัน แล้วกดดึงมาจัดต่อได้ ไม่กลายเป็น 2 รายการ
@@ -393,11 +400,11 @@ TournamentManager ใช้งาน**ฟรี** · © JamornzMedia
 
 You need Windows 10 or 11 (64-bit).
 
-1. Open [Releases](https://github.com/JamornzMedia/TournamentManager/releases/latest) and download `TournamentManager_v0.1.14_Windows_x64_Setup.exe`.
+1. Open [Releases](https://github.com/JamornzMedia/TournamentManager/releases/latest) and download `TournamentManager_v0.1.15_Windows_x64_Setup.exe`.
 2. Run it. Administrator rights are not needed. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**.
 3. Open TournamentManager from the desktop icon.
 
-To update, install the new version over the old one. Your tournaments, teams and logos stay in place.
+From v0.1.15 the program tells you about a new version, then downloads and installs it when you click. To update from an older version, install the new one over it. Your tournaments, teams and logos stay in place.
 
 ### Show live scores to viewers
 
